@@ -1,0 +1,1707 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#173d2b">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Explore Ranthambore National Park, its historic fort, wildlife and the beauty of Rajasthan.">
+<title>Explore Ranthambore | Discover the Wild Rajasthan</title>
+
+<style>
+:root {
+    --bg: #ffffff;
+    --text: #202820;
+    --muted: #657168;
+    --green: #173d2b;
+    --green2: #24583d;
+    --gold: #d6ad62;
+    --card: #f4f6f1;
+    --border: #dce3dc;
+    --navtext: #ffffff;
+    --shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+body.dark {
+    --bg: #111b15;
+    --text: #edf2ed;
+    --muted: #bac7bc;
+    --green: #0d281b;
+    --green2: #1b4931;
+    --card: #1c2a21;
+    --border: #34463a;
+    --navtext: #ffffff;
+    --shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: background 0.3s, color 0.3s;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading h2 {
+    font-size: clamp(27px, 4vw, 36px);
+    color: var(--green2);
+    margin-bottom: 8px;
+}
+
+body.dark .section-heading h2 {
+    color: #b9d6bd;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+/* HEADER */
+
+.header {
+    background: var(--bg);
+    padding: 17px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 52px;
+    height: 52px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    display: grid;
+    place-items: center;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: bold;
+    color: var(--green2);
+    line-height: 1.2;
+}
+
+body.dark .brand-name {
+    color: #d6e6d8;
+}
+
+.brand-tagline {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: var(--green);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+.nav-inner {
+    width: min(1120px, 90%);
+    min-height: 58px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-btn, .menu-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 7px;
+    padding: 7px 11px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(8,25,16,0.86), rgba(8,25,16,0.18)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/Ranthambore%20landscape.jpg") center/cover;
+    color: white;
+}
+
+.hero-content {
+    width: min(1120px, 90%);
+    margin: auto;
+    padding: 90px 0;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #f4d99e;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 8vw, 76px);
+    line-height: 1.08;
+    max-width: 720px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 590px;
+    font-size: 17px;
+    color: #f0f0e9;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: #1c2b20;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.main-btn:hover {
+    background: #f0cb83;
+    transform: translateY(-2px);
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.about-grid img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.about-text h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.about-text p {
+    color: var(--muted);
+    margin-bottom: 13px;
+}
+
+/* PARK AND FORT CARDS */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.feature-card img {
+    height: 260px;
+    width: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.feature-content {
+    padding: 23px;
+}
+
+.feature-content h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.feature-content p {
+    color: var(--muted);
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    background: var(--card);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.35s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+.gallery-caption {
+    padding: 10px 12px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* RAJASTHAN ARTICLE */
+
+.rajasthan-article {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.rajasthan-article p {
+    color: var(--muted);
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.rajasthan-article h3 {
+    color: var(--green2);
+    margin: 22px 0 8px;
+}
+
+body.dark .rajasthan-article h3 {
+    color: #c5dfc9;
+}
+
+/* VISIT INFORMATION */
+
+.visit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.visit-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.visit-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.visit-card h3 {
+    margin-bottom: 8px;
+    color: var(--green2);
+}
+
+body.dark .visit-card h3 {
+    color: #c5dfc9;
+}
+
+.visit-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.notice {
+    margin-top: 25px;
+    background: var(--card);
+    border-left: 4px solid var(--gold);
+    padding: 17px 20px;
+    color: var(--muted);
+}
+
+/* FEEDBACK */
+
+.feedback-wrap {
+    max-width: 700px;
+    margin: auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.feedback-wrap label {
+    display: block;
+    margin: 13px 0 5px;
+    font-weight: bold;
+}
+
+.feedback-wrap input,
+.feedback-wrap textarea,
+.feedback-wrap select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+}
+
+.feedback-wrap textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.feedback-wrap button {
+    border: none;
+    margin-top: 18px;
+    cursor: pointer;
+}
+
+.form-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+#form-message {
+    margin-top: 12px;
+    color: var(--green2);
+    font-weight: bold;
+}
+
+body.dark #form-message {
+    color: #c5dfc9;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #102c1e;
+    color: white;
+    padding: 38px 5% 20px;
+    text-align: center;
+}
+
+.footer h2 {
+    font-family: Georgia, serif;
+    color: #e1c17e;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    color: #d1ddd3;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 18px 0;
+}
+
+.footer-links a {
+    color: #e9e9e9;
+    font-size: 13px;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 20px;
+    padding-top: 17px;
+    font-size: 12px !important;
+}
+
+/* IMAGE LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    background: rgba(0,0,0,0.93);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 95%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 38px;
+    cursor: pointer;
+}
+
+/* BACK TO TOP */
+
+#topBtn {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 90;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: #17291d;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .visit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+    .header {
+        padding: 13px 5%;
+    }
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .brand-tagline {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+        font-size: 25px;
+    }
+
+    .nav-inner {
+        min-height: 55px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 55px;
+        left: 0;
+        right: 0;
+        background: var(--green);
+        padding: 15px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 470px;
+        background-position: 58% center;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .about-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid img {
+        height: 260px;
+    }
+
+    .gallery-grid {
+        gap: 10px;
+    }
+
+    .gallery-item img {
+        height: 150px;
+    }
+
+    .visit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rajasthan-article,
+    .feedback-wrap {
+        padding: 20px;
+    }
+}
+
+
+/* EXTRA CONTENT */
+.info-grid, .facts-grid, .nearby-grid, .faq-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+.info-card, .fact-card, .nearby-card, .faq-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+.info-card h3, .fact-card h3, .nearby-card h3, .faq-item summary {
+    color: var(--green2);
+    margin-bottom: 8px;
+}
+body.dark .info-card h3, body.dark .fact-card h3,
+body.dark .nearby-card h3, body.dark .faq-item summary {
+    color: #c5dfc9;
+}
+.info-card p, .fact-card p, .nearby-card p, .faq-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+.fact-number {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+}
+.faq-list { grid-template-columns: 1fr; }
+.faq-item summary { cursor: pointer; font-weight: bold; }
+.faq-item p { padding-top: 8px; }
+.form-success { display:none; }
+@media(max-width: 800px) {
+    .info-grid, .facts-grid, .nearby-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media(max-width: 650px) {
+    .info-grid, .facts-grid, .nearby-grid { grid-template-columns: 1fr; }
+}
+
+
+
+/* ===== PROFESSIONAL POLISH & MOBILE OPTIMIZATION ===== */
+html {
+    scroll-padding-top: 76px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.header {
+    min-height: 82px;
+}
+
+.brand {
+    min-width: 0;
+}
+
+.brand-name {
+    letter-spacing: 0.2px;
+}
+
+.logo {
+    flex: 0 0 auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+}
+
+.navbar {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.theme-btn,
+.menu-btn {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-grid;
+    place-items: center;
+    transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.theme-btn:hover,
+.menu-btn:hover {
+    background: rgba(255,255,255,0.12);
+    border-color: var(--gold);
+}
+
+.hero {
+    background-color: #173d2b;
+    background-position: center;
+}
+
+.hero-content {
+    animation: heroReveal 0.8s ease both;
+}
+
+@keyframes heroReveal {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.main-btn {
+    min-height: 46px;
+}
+
+.feature-card,
+.visit-card,
+.gallery-item,
+.rajasthan-article,
+.feedback-wrap {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.feature-card:hover,
+.visit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(0,0,0,0.12);
+}
+
+.feature-card img,
+.gallery-item img,
+.about-grid img {
+    background: var(--card);
+}
+
+.gallery-item img {
+    transition: transform 0.35s ease, filter 0.35s ease;
+}
+
+.gallery-item:hover img {
+    filter: saturate(1.08);
+}
+
+.feedback-wrap input,
+.feedback-wrap textarea,
+.feedback-wrap select {
+    min-height: 46px;
+}
+
+.feedback-wrap textarea {
+    min-height: 130px;
+}
+
+.footer {
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+}
+
+#topBtn {
+    min-width: 46px;
+    min-height: 46px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox {
+    padding: max(18px, env(safe-area-inset-top)) 14px max(18px, env(safe-area-inset-bottom));
+}
+
+.lightbox img {
+    max-width: 100%;
+}
+
+@media (max-width: 800px) {
+    .container,
+    .nav-inner,
+    .hero-content {
+        width: min(92%, 680px);
+    }
+
+    .section {
+        padding: 62px 0;
+    }
+
+    .feature-content {
+        padding: 20px;
+    }
+
+    .visit-card {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 650px) {
+    .header {
+        min-height: 72px;
+        padding: 11px 4%;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand-name {
+        font-size: clamp(16px, 4.5vw, 19px);
+    }
+
+    .brand-tagline {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .logo {
+        width: 43px;
+        height: 43px;
+        font-size: 24px;
+    }
+
+    .nav-inner {
+        width: 92%;
+        min-height: 58px;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .nav-links {
+        top: 58px;
+        max-height: calc(100vh - 130px);
+        overflow-y: auto;
+        padding: 10px 5% 16px;
+        border-top: 1px solid rgba(255,255,255,0.12);
+        box-shadow: 0 12px 18px rgba(0,0,0,0.18);
+    }
+
+    .nav-links a {
+        width: 100%;
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 480px;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding: 76px 0;
+    }
+
+    .hero-tag {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero p {
+        max-width: 100%;
+        line-height: 1.65;
+    }
+
+    .section {
+        padding: 50px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 27px;
+    }
+
+    .about-grid {
+        gap: 22px;
+    }
+
+    .about-grid img {
+        height: 235px;
+    }
+
+    .feature-card img {
+        height: 225px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .gallery-item img {
+        height: clamp(125px, 36vw, 165px);
+    }
+
+    .gallery-caption {
+        padding: 8px 9px;
+        font-size: 12px;
+    }
+
+    .rajasthan-article {
+        padding: 20px 17px;
+    }
+
+    .rajasthan-article p {
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .feedback-wrap {
+        padding: 20px 17px;
+    }
+
+    .footer-links {
+        gap: 8px 16px;
+    }
+
+    #topBtn {
+        right: 14px;
+        bottom: max(14px, env(safe-area-inset-bottom));
+    }
+}
+
+@media (max-width: 360px) {
+    .brand-tagline {
+        letter-spacing: 0.3px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-item img {
+        height: 125px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+    <a href="#home" class="brand">
+        <div class="logo">R</div>
+        <div>
+            <div class="brand-name">Explore Ranthambore</div>
+            <div class="brand-tagline">DISCOVER THE WILD RAJASTHAN</div>
+        </div>
+    </a>
+</header>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+    <div class="nav-inner">
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#park" onclick="closeMenu()">National Park</a></li>
+            <li><a href="#fort" onclick="closeMenu()">Fort</a></li>
+            <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="#rajasthan" onclick="closeMenu()">Rajasthan</a></li>
+            <li><a href="#visit" onclick="closeMenu()">Visit Info</a></li>
+            <li><a href="#facts" onclick="closeMenu()">Facts</a></li>
+            <li><a href="#nearby" onclick="closeMenu()">Nearby</a></li>
+            <li><a href="#faq" onclick="closeMenu()">FAQ</a></li>
+            <li><a href="#feedback" onclick="closeMenu()">Feedback</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-btn" id="themeBtn"
+                onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
+            <button class="menu-btn" type="button" onclick="toggleMenu()"
+                aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="hero-tag">WELCOME TO THE WILD</span>
+        <h1>Explore the Beauty of Ranthambore</h1>
+        <p>
+            Discover the home of majestic tigers, ancient forts,
+            beautiful lakes and the incredible natural heritage
+            of Rajasthan.
+        </p>
+        <a href="#about" class="main-btn">Explore More</a>
+    </div>
+</section>
+
+<!-- ABOUT RANTHAMBORE -->
+
+<section class="section" id="about">
+    <div class="container">
+        <div class="section-heading">
+            <h2>About Ranthambore</h2>
+            <p>A beautiful meeting point of wildlife, history and nature.</p>
+        </div>
+
+        <div class="about-grid">
+            <img loading="lazy" decoding="async"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Ranthambore%20landscape.jpg"
+                alt="Landscape of Ranthambore"
+                onclick="openImage(this.src)">
+
+            <div class="about-text">
+                <h3>The Wild Heart of Rajasthan</h3>
+                <p>
+                    Ranthambore is one of the most famous wildlife
+                    destinations in India. Located in Sawai Madhopur
+                    district of Rajasthan, it is known for its
+                    beautiful landscapes, historic structures and
+                    rich variety of wildlife.
+                </p>
+                <p>
+                    The region is especially popular for its Bengal
+                    tigers. Visitors may also see deer, crocodiles,
+                    birds, monkeys and many other animals in their
+                    natural surroundings.
+                </p>
+                <p>
+                    The historic Ranthambore Fort, peaceful lakes
+                    and green forest areas make this destination
+                    special for nature and history lovers.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NATIONAL PARK AND FORT -->
+
+<section class="section" id="park" style="background:var(--card);">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Explore Ranthambore</h2>
+            <p>Discover two of the region's most remarkable attractions.</p>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20in%20Ranthambore%20National%20Park%2C%20Rajasthan.jpg"
+                    alt="Tiger in Ranthambore National Park"
+                    onclick="openImage(this.src)">
+
+                <div class="feature-content">
+                    <h3>1. Ranthambore National Park</h3>
+                    <p>
+                        Ranthambore National Park is a well-known
+                        wildlife destination in Rajasthan. It is
+                        famous for its Bengal tigers and diverse
+                        natural habitats. The park includes forests,
+                        grasslands, rocky hills and lakes that support
+                        many species of plants and animals.
+                        Visitors can explore designated safari routes
+                        with authorised guides and vehicles. The park
+                        is also an important place for wildlife
+                        conservation and nature education.
+                    </p>
+                </div>
+            </article>
+
+            <article class="feature-card" id="fort">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Ranthambhore%20Fort%20View.jpg"
+                    alt="Ranthambore Fort view"
+                    onclick="openImage(this.src)">
+
+                <div class="feature-content">
+                    <h3>2. Ranthambore Fort</h3>
+                    <p>
+                        Ranthambore Fort is a historic landmark
+                        situated within the national park landscape.
+                        It is known for its old stone walls, gateways,
+                        temples and impressive hilltop location.
+                        The fort offers beautiful views of the
+                        surrounding forests and lakes. Its history
+                        reflects the rich heritage of Rajasthan and
+                        the importance of its hill forts. The fort
+                        is recognised as part of the UNESCO-listed
+                        Hill Forts of Rajasthan.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- IMAGE GALLERY -->
+
+<section class="section" id="gallery">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Photo Gallery</h2>
+            <p>Beautiful sights from the Ranthambore region. Tap a photo to enlarge it.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20at%20Ranthambore%20National%20Park.jpg"
+                    alt="Tiger at Ranthambore"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">The Bengal Tiger</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20lake%20and%20dead%20woods%20at%20Ranthambore%20National%20Park%20%28India%2C%202015%29.jpg"
+                    alt="Lake and forest at Ranthambore"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">Forest and Lake</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Jogi%20Mahal%20%282544289085%29.jpg"
+                    alt="Jogi Mahal"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">Jogi Mahal</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/View%20of%20the%20park%20from%20the%20Fort%20in%20Ranthambore%20National%20Park.jpg"
+                    alt="View of the park from the fort"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">View from the Fort</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Padam%20Talao%20Lake%2C%20Ranthambore%20National%20Park%20%282014%29.jpg"
+                    alt="Padam Talao Lake"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">Padam Talao Lake</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20crocodile%20at%20Ranthambore%20National%20Park%20%282016%29.jpg"
+                    alt="Crocodile at Ranthambore"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">Wildlife of Ranthambore</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Ranthambore%20landscape.jpg"
+                    alt="Ranthambore landscape"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">Natural Landscape</div>
+            </div>
+
+            <div class="gallery-item">
+                <img loading="lazy" decoding="async"
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Tiger%20in%20Ranthambhore%20National%20Park.jpg"
+                    alt="Tiger in Ranthambore forest"
+                    onclick="openImage(this.src)">
+                <div class="gallery-caption">A Wild Encounter</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT RAJASTHAN -->
+
+<section class="section" id="rajasthan" style="background:var(--card);">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Discover Rajasthan</h2>
+            <p>The land of royal heritage, colourful traditions and timeless beauty.</p>
+        </div>
+
+        <div class="rajasthan-article">
+
+            <p>
+                Rajasthan, located in the north-western part of India,
+                is one of the country's most fascinating states. Its
+                name is commonly understood as the "Land of Kings",
+                reflecting a long history of kingdoms, brave rulers
+                and magnificent architecture. The state is famous
+                for its grand forts, beautiful palaces, colourful
+                festivals, traditional villages and the warm
+                hospitality of its people. From the golden sands
+                of the Thar Desert to the green hills and lakes
+                of southern Rajasthan, the state offers a remarkable
+                variety of landscapes.
+            </p>
+
+            <h3>History and Royal Heritage</h3>
+            <p>
+                Rajasthan has a rich and varied past shaped by
+                several historic kingdoms and communities. Rajput
+                rulers built impressive forts and palaces that still
+                attract visitors from across the world. Famous
+                landmarks include Amber Fort and City Palace in
+                Jaipur, Mehrangarh Fort in Jodhpur, Jaisalmer Fort,
+                Chittorgarh Fort and the historic Ranthambore Fort.
+                These structures tell stories of architecture,
+                administration, trade, art and the region's past.
+                Many historic places are now protected heritage
+                sites and important parts of India's cultural identity.
+            </p>
+
+            <h3>Culture, Art and Festivals</h3>
+            <p>
+                The culture of Rajasthan is colourful and diverse.
+                Traditional music and dance forms such as Ghoomar
+                and Kalbeliya are recognised for their graceful
+                movements and lively performances. Folk musicians
+                use instruments such as the kamayacha, sarangi and
+                dholak. Local crafts include blue pottery, block
+                printing, miniature paintings, leather work,
+                jewellery and embroidered textiles. Festivals
+                such as Teej, Gangaur, Pushkar Fair and the Desert
+                Festival bring communities together through music,
+                dance, decoration and traditional celebrations.
+            </p>
+
+            <h3>Food and Traditional Lifestyle</h3>
+            <p>
+                Rajasthani food is known for its distinctive flavours
+                and creative use of locally available ingredients.
+                Popular dishes include dal baati churma, gatte ki
+                sabzi, ker sangri, bajre ki roti and different
+                varieties of traditional sweets. Food traditions
+                differ across regions and reflect local climate,
+                agriculture and family customs. Traditional clothing
+                is also well known: colourful turbans, ghagras,
+                odhnis and embroidered garments are part of the
+                state's visual identity. The people of Rajasthan
+                are known for preserving their customs while also
+                embracing modern life.
+            </p>
+
+            <h3>Nature and Tourism</h3>
+            <p>
+                Rajasthan is not only about forts and deserts.
+                It also has lakes, forests, hills and wildlife
+                reserves. Ranthambore National Park is famous for
+                its Bengal tigers and forest scenery. Sariska Tiger
+                Reserve, Keoladeo National Park and the desert
+                landscapes around Jaisalmer are other important
+                natural attractions. Udaipur is admired for its
+                lakes, while Mount Abu offers a hill-station
+                experience. These destinations show the natural
+                variety of the state and provide opportunities
+                for learning about wildlife and conservation.
+            </p>
+
+            <h3>A Destination Full of Experiences</h3>
+            <p>
+                Rajasthan welcomes visitors with a combination
+                of history, nature, art, architecture and food.
+                Every region has its own traditions and stories.
+                Whether someone explores an ancient fort, watches
+                a folk performance, visits a peaceful lake or
+                learns about wildlife, the experience can create
+                lasting memories. Rajasthan's heritage is a
+                valuable part of India's history, and protecting
+                its monuments, natural habitats and cultural
+                traditions is important for future generations.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<!-- VISIT INFORMATION -->
+
+<section class="section" id="visit">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Plan Your Visit</h2>
+            <p>A few useful things to know before exploring Ranthambore.</p>
+        </div>
+
+        <div class="visit-grid">
+
+            <div class="visit-card">
+                <div class="visit-icon">🗓️</div>
+                <h3>Best Season</h3>
+                <p>
+                    The cooler months are generally more comfortable
+                    for exploring the region. Park conditions and
+                    safari availability can change during the year.
+                </p>
+            </div>
+
+            <div class="visit-card">
+                <div class="visit-icon">🚙</div>
+                <h3>Wildlife Safari</h3>
+                <p>
+                    Safaris are conducted in designated park zones with authorised
+                    vehicles and guides. Follow park rules, keep a respectful
+                    distance from wildlife and never feed or disturb animals.
+                    Check official booking information before making travel plans.
+                </p>
+            </div>
+
+            <div class="visit-card">
+                <div class="visit-icon">📍</div>
+                <h3>How to Reach</h3>
+                <p>
+                    Sawai Madhopur is the main railhead for visitors to
+                    Ranthambore. Plan your onward journey to the park in advance
+                    and confirm local transport arrangements.
+                </p>
+            </div>
+        </div>
+        <div class="notice">
+            <strong>Travel note:</strong> Safari timings, park access, fees and
+            seasonal rules may change. Check current details with official
+            Rajasthan Forest Department or authorised booking sources before
+            travelling.
+        </div>
+    </div>
+</section>
+
+<!-- INTERESTING FACTS -->
+<section class="section" id="facts" style="background:var(--card);">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Interesting Facts</h2>
+            <p>A few fascinating things about the Ranthambore region.</p>
+        </div>
+        <div class="facts-grid">
+            <article class="fact-card">
+                <div class="fact-number">01</div>
+                <h3>Historic Fort</h3>
+                <p>Ranthambore Fort stands on a rocky hill and is part of the UNESCO-listed Hill Forts of Rajasthan.</p>
+            </article>
+            <article class="fact-card">
+                <div class="fact-number">02</div>
+                <h3>Wildlife Habitat</h3>
+                <p>The park's landscape includes dry forests, grasslands, rocky areas and lakes that support diverse wildlife.</p>
+            </article>
+            <article class="fact-card">
+                <div class="fact-number">03</div>
+                <h3>Famous Tigers</h3>
+                <p>Ranthambore is widely known for its Bengal tigers and has played an important role in tiger conservation.</p>
+            </article>
+            <article class="fact-card">
+                <div class="fact-number">04</div>
+                <h3>Beautiful Lakes</h3>
+                <p>Water bodies such as Padam Talao are notable features of the park's scenery.</p>
+            </article>
+            <article class="fact-card">
+                <div class="fact-number">05</div>
+                <h3>Many Bird Species</h3>
+                <p>The region is also enjoyed by birdwatchers because many kinds of birds use its forests and wetlands.</p>
+            </article>
+            <article class="fact-card">
+                <div class="fact-number">06</div>
+                <h3>Heritage and Nature</h3>
+                <p>Ranthambore brings together natural landscapes, wildlife and centuries of regional history.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- NEARBY PLACES -->
+<section class="section" id="nearby">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Explore Nearby Places</h2>
+            <p>More places to discover around Sawai Madhopur and Rajasthan.</p>
+        </div>
+        <div class="nearby-grid">
+            <article class="nearby-card">
+                <h3>Trinetra Ganesh Temple</h3>
+                <p>A well-known temple located within the historic Ranthambore Fort complex.</p>
+            </article>
+            <article class="nearby-card">
+                <h3>Padam Talao</h3>
+                <p>A scenic lake inside the national park, known for its peaceful natural setting.</p>
+            </article>
+            <article class="nearby-card">
+                <h3>Surwal Lake</h3>
+                <p>A seasonal wetland near Sawai Madhopur that can attract a variety of birds.</p>
+            </article>
+            <article class="nearby-card">
+                <h3>Chauth Mata Temple</h3>
+                <p>A respected hilltop temple in the wider Sawai Madhopur region.</p>
+            </article>
+            <article class="nearby-card">
+                <h3>Sawai Madhopur</h3>
+                <p>The nearby town that serves as an important access point for visitors to Ranthambore.</p>
+            </article>
+            <article class="nearby-card">
+                <h3>Jaipur</h3>
+                <p>Rajasthan's capital, known for its historic architecture, markets and cultural attractions.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="background:var(--card);">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers to common questions about visiting Ranthambore.</p>
+        </div>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Where is Ranthambore National Park located?</summary>
+                <p>It is located in the Sawai Madhopur district of Rajasthan, India.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What is Ranthambore famous for?</summary>
+                <p>It is especially known for Bengal tigers, varied wildlife, scenic lakes and the historic Ranthambore Fort.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Can visitors go on a wildlife safari?</summary>
+                <p>Yes. Visitors can book authorised safari experiences when available. Follow current park rules and booking instructions.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Will I definitely see a tiger?</summary>
+                <p>No wildlife sighting is guaranteed. Animals move freely in their natural habitat, so every safari is different.</p>
+            </details>
+            <details class="faq-item">
+                <summary>What should I check before travelling?</summary>
+                <p>Check current park opening information, safari availability, authorised booking details, weather and local travel arrangements.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- FEEDBACK -->
+<section class="section" id="feedback">
+    <div class="container">
+        <div class="section-heading">
+            <h2>Share Your Feedback</h2>
+            <p>Help us make Explore Ranthambore better.</p>
+        </div>
+        <div class="feedback-wrap">
+            <form id="feedbackForm">
+                <label for="visitorName">Name (optional)</label>
+                <input id="visitorName" name="visitorName" type="text" placeholder="Enter your name">
+                <label for="rating">How was your experience?</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Choose a rating</option>
+                    <option>Excellent</option>
+                    <option>Very good</option>
+                    <option>Good</option>
+                    <option>Needs improvement</option>
+                </select>
+                <label for="comments">Your feedback</label>
+                <textarea id="comments" name="comments" placeholder="Write your suggestions..." required></textarea>
+                <button class="main-btn" type="submit">Submit Feedback</button>
+                <p class="form-note">Demo form: your message is not sent, stored or shared. This form only displays a confirmation on this page.</p>
+                <p id="form-message" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>Explore Ranthambore</h2>
+    <p>Discover the wild beauty, history and heritage of Rajasthan.</p>
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#facts">Facts</a>
+        <a href="#faq">FAQ</a>
+        <a href="#feedback">Feedback</a>
+    </div>
+    <p class="copyright">© <span id="year"></span> Explore Ranthambore. Created as an educational website.</p>
+</footer>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photo" onclick="closeImage()">
+    <button class="close-lightbox" type="button" aria-label="Close image" onclick="closeImage()">×</button>
+    <img loading="lazy" decoding="async" id="lightboxImage" src="" alt="Expanded view" onclick="event.stopPropagation()">
+</div>
+
+<button id="topBtn" type="button" aria-label="Back to top" onclick="goTop()">↑</button>
+
+<script>
+/* Navigation menu */
+function toggleMenu() {
+    const nav = document.getElementById("navLinks");
+    const button = document.querySelector(".menu-btn");
+    if (!nav) return;
+    const isOpen = nav.classList.toggle("open");
+    if (button) button.setAttribute("aria-expanded", String(isOpen));
+}
+function closeMenu() {
+    const nav = document.getElementById("navLinks");
+    const button = document.querySelector(".menu-btn");
+    if (nav) nav.classList.remove("open");
+    if (button) button.setAttribute("aria-expanded", "false");
+}
+
+/* Dark and light theme */
+function setTheme(isDark) {
+    document.body.classList.toggle("dark", isDark);
+    const button = document.getElementById("themeBtn");
+    if (button) {
+        button.textContent = isDark ? "☀" : "☾";
+        button.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    }
+    try { localStorage.setItem("ranthambore-theme", isDark ? "dark" : "light"); } catch (error) {}
+}
+function toggleTheme() {
+    setTheme(!document.body.classList.contains("dark"));
+}
+
+/* Image viewer */
+function openImage(src) {
+    const box = document.getElementById("lightbox");
+    const image = document.getElementById("lightboxImage");
+    if (!box || !image) return;
+    image.src = src;
+    box.classList.add("show");
+    document.body.style.overflow = "hidden";
+}
+function closeImage() {
+    const box = document.getElementById("lightbox");
+    const image = document.getElementById("lightboxImage");
+    if (!box) return;
+    box.classList.remove("show");
+    document.body.style.overflow = "";
+    if (image) image.src = "";
+}
+
+/* Back to top */
+function goTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    /* Restore saved theme safely */
+    let savedTheme = "light";
+    try { savedTheme = localStorage.getItem("ranthambore-theme") || "light"; } catch (error) {}
+    setTheme(savedTheme === "dark");
+
+    /* Footer year */
+    const year = document.getElementById("year");
+    if (year) year.textContent = new Date().getFullYear();
+
+    /* Scroll-to-top visibility */
+    const topButton = document.getElementById("topBtn");
+    window.addEventListener("scroll", function () {
+        if (topButton) topButton.style.display = window.scrollY > 350 ? "flex" : "none";
+    });
+
+    /* Demo feedback only: no network request and no data storage */
+    const form = document.getElementById("feedbackForm");
+    if (form) {
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            const message = document.getElementById("form-message");
+            if (message) message.textContent = "Thank you! Your feedback demo has been completed.";
+            form.reset();
+        });
+    }
+
+    /* Close overlays and menu with Escape */
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeImage();
+            closeMenu();
+        }
+    });
+
+    /* Close mobile menu after choosing a link */
+    document.querySelectorAll("#navLinks a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+});
+</script>
+</body>
+</html>      
